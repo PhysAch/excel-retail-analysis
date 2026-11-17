@@ -15,6 +15,14 @@ The dataset contains all transactions occurring between 01/12/2010 and 09/12/201
 **Data Loading Strategy:** 
 Because the data must be imported into Excel via Power Query, a local copy of the dataset is provided in `data/raw/online-retail.csv`. If you clone this repository, ensure the file remains in this exact directory, as Power Query requires a static file path to refresh the data successfully.
 
+## 🧹 Data Cleaning & Transformation (Power Query)
+The raw dataset contained several real-world anomalies typical of transactional data. The following cleaning steps were applied in Power Query to ensure data integrity:
+- **Cancelled Orders:** Filtered out invoices starting with 'C'.
+- **Returns/Negative Quantities:** Removed rows with `Quantity <= 0` to ensure accurate revenue calculation.
+- **Invalid Prices:** Removed rows with `UnitPrice <= 0`.
+- **Feature Engineering:** Created a `TotalRevenue` column (`Quantity * UnitPrice`) and extracted `Year` and `Month` dimensions from the `InvoiceDate` for time-series analysis.
+- **Data Types:** Ensured precise data types (e.g., Decimal for monetary values) to prevent aggregation errors.
+
 ## 🛠️ Tools & Technologies
 - **Microsoft Excel** (Environment)
 - **Power Query** (ETL - Extract, Transform, Load)
@@ -42,8 +50,8 @@ excel-retail-analysis/
 ```
 ## 🗺️ Project Roadmap
 - [x] **Phase 1: Setup** (Repository structure, data sourcing)
-- [ ] **Phase 2: Data Cleaning (Power Query)** - Handling missing values, filtering negative quantities/returns.
-- [ ] **Phase 3: Feature Engineering** - Creating Total Revenue, extracting Month/Year.
+- [x] **Phase 2: Data Cleaning (Power Query)** - Handling missing values, filtering negative quantities/returns.
+- [x] **Phase 3: Feature Engineering** - Creating Total Revenue, extracting Month/Year.
 - [ ] **Phase 4: KPI Definition** - Total Revenue, Total Orders, AOV.
 - [ ] **Phase 5: Pivot Tables & Analysis** - Aggregating by Country, Product, Time.
 - [ ] **Phase 6: Interactive Dashboard** - Final UI design.
@@ -57,7 +65,7 @@ excel-retail-analysis/
 
 ## 👤 Author
 **Ahmad Cheshmbrah**  
-*Physics MSc | Aspiring Data Analyst*
+*Physics MSc |  Data Analyst*
 
 - **LinkedIn:** [linkedin.com/in/ahmad-cheshmbrah](https://www.linkedin.com/in/ahmad-cheshmbrah)
 - **GitHub:** [@PhysAch](https://github.com/PhysAch)

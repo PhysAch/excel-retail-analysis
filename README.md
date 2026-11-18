@@ -29,8 +29,13 @@ The raw dataset contained several real-world anomalies typical of transactional 
 - **Pivot Tables & Charts** (Data Aggregation)
 - **Slicers & Timeline** (Interactive UI)
 
----
 
+## 🔍 Key Analysis Performed
+- **Revenue KPIs:** Calculated Total Revenue, Total Orders, and Average Order Value (AOV).
+- **Monthly Trend:** Analyzed revenue fluctuations across different months to identify peak sales periods.
+- **Top Products:** Identified the top 10 revenue-generating products.
+- **Regional Performance:** Evaluated sales distribution across different countries to highlight key markets.
+---
 ## 📂 Project Structure
 ```text
 excel-retail-analysis/
@@ -52,8 +57,8 @@ excel-retail-analysis/
 - [x] **Phase 1: Setup** (Repository structure, data sourcing)
 - [x] **Phase 2: Data Cleaning (Power Query)** - Handling missing values, filtering negative quantities/returns.
 - [x] **Phase 3: Feature Engineering** - Creating Total Revenue, extracting Month/Year.
-- [ ] **Phase 4: KPI Definition** - Total Revenue, Total Orders, AOV.
-- [ ] **Phase 5: Pivot Tables & Analysis** - Aggregating by Country, Product, Time.
+- [x] **Phase 4: KPI Definition** - Total Revenue, Total Orders, AOV.
+- [x] **Phase 5: Pivot Tables & Analysis** - Aggregating by Country, Product, Time.
 - [ ] **Phase 6: Interactive Dashboard** - Final UI design.
 
 ## 🚀 How to Use

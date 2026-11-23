@@ -1,8 +1,10 @@
 # 🛒 Retail Sales Analysis (Excel & Power Query)
 
 **Author:** Ahmad Cheshmbrah  
-**Last Updated:** 2026-11-17  
+**Last Updated:** 2026-11-23  
 **Dataset Source:** [UCI Online Retail Dataset](https://archive.ics.uci.edu/ml/datasets/online+retail) (Raw data via [GitHub](https://raw.githubusercontent.com/nyangweso-rodgers/Data_Analytics/main/Datasets/online-retail.csv))
+
+![Dashboard Preview](reports/dashboard_preview.png)
 
 ## 📌 Project Overview
 This project focuses on analyzing a real-world transactional dataset to uncover actionable business insights for an online retail company. The objective is to take raw, unstructured data and transform it into a clean, reliable model to evaluate sales performance, identify top-performing products, and assess regional markets.
@@ -59,7 +61,7 @@ excel-retail-analysis/
 - [x] **Phase 3: Feature Engineering** - Creating Total Revenue, extracting Month/Year.
 - [x] **Phase 4: KPI Definition** - Total Revenue, Total Orders, AOV.
 - [x] **Phase 5: Pivot Tables & Analysis** - Aggregating by Country, Product, Time.
-- [ ] **Phase 6: Interactive Dashboard** - Final UI design.
+- [x] **Phase 6: Interactive Dashboard** - Final UI design.
 
 ## 🚀 How to Use
 1. Clone the repository to your local machine.
